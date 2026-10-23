@@ -4,22 +4,22 @@ configuration {
 }
 
 * {
-        background: #241D27;
-        surface: #302532;
-        surface-hover: #3B3040;
+        background: #2A2128;
+        surface: #352B35;
+        surface-hover: #3F3340;
 
-        foreground: #FFF3E8;
-        foreground-dim: #D4C2CE;
+        foreground: #FFF5EF;
+        foreground-dim: #DCC9D0;
 
-        accent: #E8A6C8;
-        accent-soft: #E8A6C825;
-        accent-border: #E8A6C880;
+        accent: #E4A5B5;
+        accent-soft: #E4A5B525;
+        accent-border: #E4A5B580;
 
-        lavender: #CDB4E9;
-        blue: #A9D8F0;
+        lavender: #C9B7DB;
+        blue: #A8B4D8;
         mint: #B8DDBF;
-        peach: #F1B89D;
-        butter: #F3DFA5;
+        peach: #EFC4B5;
+        butter: #F0DFC0;
 
         transparent: #00000000;
 }
@@ -88,7 +88,7 @@ element {
         background-color: @surface;
 
         border: 1px;
-        border-color: #E8A6C812;
+        border-color: #E4A5B512;
         border-radius: 16px;
 
         padding: 7px;

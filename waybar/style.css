@@ -3,7 +3,7 @@
 * {
 	all: unset;
 	font-family: "Fredoka", "JetBrainsMono Nerd Font";
-	transition: all .3s ease-in-out;
+	transition: all .5s ease-out;
 }
 
 window {
@@ -16,77 +16,94 @@ window {
 	padding: 0;
 	border: none;
 	border-radius: 0;
-	background-color: rgba(36, 29, 39, 0.94);
+	background-color: rgba(42, 33, 40, 0.88);
 	padding: 10px;
-	border-radius: 20px;
-	border: 1px solid #FFD9EC;
+	border-radius: 24px;
+	border: 1.5px solid #EFB9C7;
+	box-shadow: 0 6px 24px rgba(239, 185, 199, 0.18),
+	            0 0 10px rgba(239, 185, 199, 0.25);
 }
 
 #clock {
 	font-size: 28px;
 	font-weight: 600;
-	color: #FFD9EC;
-	background-color: rgba(232,166,200,0.20);
-	border: 1px solid rgba(232,166,200,0.55);
+	color: #FFF5EF;
+	background-color: rgba(239,185,199,0.20);
+	border: 1.5px solid #EFB9C7;
 	border-radius: 16px;
 	padding: 1px 18px;
 	margin: 0 8px;
-	text-shadow: 0 0 12px rgba(232,166,200,0.7);
-	
+	text-shadow: 0 0 14px rgba(239,185,199,0.65);
 }
 
 #workspaces {
 	margin: 0 8px;
-	color: #CDB4E9;
+	color: #C9B7DB;
 }
 
 #workspaces button {
 	margin: 0 4px;
-	color: #CDB4E9;
-	background-color: rgba(205,180,233,0.14);
-	border: 1px solid rgba(205,180,233,0.45);
+	color: #EFB9C7;
+	background-color: rgba(239,185,199,0.12);
+	border: 1.5px solid rgba(239,185,199,0.75);
 	border-radius: 12px;
 	padding: 3px 12px;
 	font-size: 18px;
 	font-weight: 600;
+	transition: all .4s ease-out;
 }
 
 #workspaces button:hover {
-	color: #FFD9EC;
-	background-color: rgba(232,166,200,0.26);
+	color: #FFF5EF;
+	background-color: rgba(239,185,199,0.30);
 }
 
 #workspaces button.active {
 	padding: 3px 28px;
 	text-shadow: none;
-	box-shadow: 0 0 8px rgba(232,166,200,0.8);
-    background-color: #E8A6C8;
-    border-color: #FFD9EC;
-	color: #241D27;
+	box-shadow: 0 0 12px rgba(228,165,181,0.45);
+	background-color: #EFB9C7;
+	border-color: #EFB9C7;
+	color: #2A2128;
 }
 
 #pulseaudio {
-	color: #F3DFA5;
-	background-color: rgba(241,184,157,0.16);
-	border: 1px solid rgba(243,223,165,0.45);
+	color: #EFB9C7;
+	background-color: rgba(239,185,199,0.14);
+	border: 1.5px solid rgba(239,185,199,0.75);
 	border-radius: 14px;
 	padding: 1px 12px;
 	margin: 0 8px;
 }
 
 #memory {
-	color: #CDB4E9;
-	background-color: rgba(205,180,233,0.16);
-	border: 1px solid rgba(205,180,233,0.45);
+	color: #EFB9C7;
+	background-color: rgba(239,185,199,0.14);
+	border: 1.5px solid rgba(239,185,199,0.75);
 	border-radius: 14px;
 	padding: 1px 12px;
 	margin: 0 8px;
 }
 #custom-calendar {
-    color: #e8a6c8;
-    background: rgba(205, 180, 233, 0.12);
-    border: 1px solid rgba(205, 180, 233, 0.35);
+    color: #EFB9C7;
+    background: rgba(239,185,199,0.12);
+    border: 1.5px solid rgba(239,185,199,0.75);
     border-radius: 12px;
     padding: 1px 15px;
     margin: 0px;
 }
+#custom-image {
+    min-width: 48px;
+    min-height: 48px;
+    background-image: url("file:///home/dulsara/.config/waybar/kurukuru.gif");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    transition: none;
+}
+#custom-image.frame-0 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-00.png"); }
+#custom-image.frame-1 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-01.png"); }
+#custom-image.frame-2 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-02.png"); }
+#custom-image.frame-3 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-03.png"); }
+#custom-image.frame-4 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-04.png"); }
+#custom-image.frame-5 { background-image: url("file:///home/dulsara/.config/waybar/kurukuru-frames/frame-05.png"); }

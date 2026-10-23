@@ -60,7 +60,7 @@ hl.curve("softSpring", {
 hl.animation({
     leaf = "global",
     enabled = true,
-    speed = 10,
+    speed = 7,
     bezier = "default"
 })
 
@@ -71,14 +71,14 @@ hl.animation({
 hl.animation({
     leaf = "windows",
     enabled = true,
-    speed = 4.2,
+    speed = 3.0,
     spring = "softSpring"
 })
 
 hl.animation({
     leaf = "windowsIn",
     enabled = true,
-    speed = 4.5,
+    speed = 3.2,
     bezier = "cinematic",
     style = "popin 92%"
 })
@@ -86,7 +86,7 @@ hl.animation({
 hl.animation({
     leaf = "windowsOut",
     enabled = true,
-    speed = 3.5,
+    speed = 2.5,
     bezier = "gentle",
     style = "popin 92%"
 })
@@ -94,7 +94,7 @@ hl.animation({
 hl.animation({
     leaf = "windowsMove",
     enabled = true,
-    speed = 4.5,
+    speed = 3.2,
     bezier = "cinematic"
 })
 
@@ -105,7 +105,7 @@ hl.animation({
 hl.animation({
     leaf = "border",
     enabled = true,
-    speed = 4,
+    speed = 2.8,
     bezier = "gentle"
 })
 
@@ -116,21 +116,21 @@ hl.animation({
 hl.animation({
     leaf = "fade",
     enabled = true,
-    speed = 3.5,
+    speed = 2.5,
     bezier = "gentle"
 })
 
 hl.animation({
     leaf = "fadeIn",
     enabled = true,
-    speed = 3,
+    speed = 2.2,
     bezier = "gentle"
 })
 
 hl.animation({
     leaf = "fadeOut",
     enabled = true,
-    speed = 3.5,
+    speed = 2.5,
     bezier = "clean"
 })
 
@@ -141,14 +141,14 @@ hl.animation({
 hl.animation({
     leaf = "layers",
     enabled = true,
-    speed = 4,
+    speed = 2.8,
     bezier = "cinematic"
 })
 
 hl.animation({
     leaf = "layersIn",
     enabled = true,
-    speed = 4,
+    speed = 3.0,
     bezier = "cinematic",
     style = "popin 94%"
 })
@@ -156,7 +156,7 @@ hl.animation({
 hl.animation({
     leaf = "layersOut",
     enabled = true,
-    speed = 3.5,
+    speed = 2.5,
     bezier = "gentle",
     style = "popin 94%"
 })
@@ -168,7 +168,7 @@ hl.animation({
 hl.animation({
     leaf = "workspaces",
     enabled = true,
-    speed = 3,
+    speed = 2.2,
     bezier = "cinematicInOut",
     style = "slide"
 })
@@ -176,7 +176,7 @@ hl.animation({
 hl.animation({
     leaf = "workspacesIn",
     enabled = true,
-    speed = 3.2,
+    speed = 2.4,
     bezier = "cinematic",
     style = "slide"
 })
@@ -184,7 +184,7 @@ hl.animation({
 hl.animation({
     leaf = "workspacesOut",
     enabled = true,
-    speed = 2.8,
+    speed = 2.0,
     bezier = "gentle",
     style = "slide"
 })
@@ -196,6 +196,6 @@ hl.animation({
 hl.animation({
     leaf = "zoomFactor",
     enabled = true,
-    speed = 6,
+    speed = 4,
     bezier = "gentle"
 })

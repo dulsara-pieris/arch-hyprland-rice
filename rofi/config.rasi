@@ -1,19 +1,19 @@
 /* =========================================================
-   SOFT MIDNIGHT ♡ — ROFI
+   BLUSH — ROFI
 
    Palette:
-   Background  #241D27
-   Surface     #302532
-   Text        #FFF3E8
-   Dim         #D4C2CE
-   Pink        #E8A6C8
-   Lavender    #CDB4E9
-   Purple      #BDA7D9
-   Blue        #A9D8F0
+   Background  #2A2128
+   Surface     #352B35
+   Text        #FFF5EF
+   Dim         #DCC9D0
+   Rose        #E4A5B5
+   Blush       #EFB9C7
+   Lavender    #C9B7DB
+   Blue        #A8B4D8
    Mint        #B8DDBF
-   Peach       #F1B89D
-   Butter      #F3DFA5
-   Border      #604D61
+   Peach       #EFC4B5
+   Butter      #F0DFC0
+   Border      #6D5666
 ========================================================= */
 
 configuration {
@@ -28,7 +28,7 @@ configuration {
 
 * {
     background-color: transparent;
-    text-color: #FFF3E8;
+    text-color: #FFF5EF;
 }
 
 
@@ -43,11 +43,11 @@ window {
     width: 620px;
     height: 430px;
 
-    background-color: #241D27;
+    background-color: #2A2128;
 
     border: 2px;
-    border-color: #E8A6C8;
-    border-radius: 24px;
+    border-color: rgba(228, 165, 181, 0.55);
+    border-radius: 26px;
 
     padding: 24px;
 }
@@ -61,7 +61,7 @@ mainbox {
     orientation: vertical;
     spacing: 18px;
 
-    background-color: #241D27;
+    background-color: #2A2128;
 }
 
 
@@ -70,10 +70,10 @@ mainbox {
 ========================================================= */
 
 inputbar {
-    background-color: #302532;
+    background-color: #352B35;
 
     border: 1px;
-    border-color: #604D61;
+    border-color: #6D5666;
     border-radius: 16px;
 
     padding: 12px 16px;
@@ -84,7 +84,7 @@ inputbar {
 prompt {
     background-color: transparent;
 
-    text-color: #E8A6C8;
+    text-color: #E4A5B5;
 
     padding: 0px 10px 0px 0px;
 }
@@ -92,8 +92,8 @@ prompt {
 entry {
     background-color: transparent;
 
-    text-color: #FFF3E8;
-    placeholder-color: #D4C2CE;
+    text-color: #FFF5EF;
+    placeholder-color: #DCC9D0;
 }
 
 
@@ -110,7 +110,7 @@ listview {
     spacing: 8px;
     scrollbar: false;
 
-    background-color: #241D27;
+    background-color: #2A2128;
 
     padding: 2px;
 }
@@ -130,9 +130,9 @@ element {
     border: 0px;
     border-radius: 14px;
 
-    background-color: #241D27;
+    background-color: #2A2128;
 
-    text-color: #FFF3E8;
+    text-color: #FFF5EF;
 }
 
 
@@ -141,13 +141,13 @@ element {
 ========================================================= */
 
 element normal.normal {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 element alternate.normal {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 
@@ -156,13 +156,13 @@ element alternate.normal {
 ========================================================= */
 
 element normal.active {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 element alternate.active {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 
@@ -171,13 +171,13 @@ element alternate.active {
 ========================================================= */
 
 element normal.urgent {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 element alternate.urgent {
-    background-color: #241D27;
-    text-color: #FFF3E8;
+    background-color: #2A2128;
+    text-color: #FFF5EF;
 }
 
 
@@ -186,33 +186,33 @@ element alternate.urgent {
 ========================================================= */
 
 element selected.normal {
-    background-color: #302532;
+    background-color: #352B35;
 
     border: 1px;
-    border-color: #E8A6C8;
+    border-color: #E4A5B5;
     border-radius: 14px;
 
-    text-color: #E8A6C8;
+    text-color: #EFB9C7;
 }
 
 element selected.active {
-    background-color: #302532;
+    background-color: #352B35;
 
     border: 1px;
-    border-color: #E8A6C8;
+    border-color: #E4A5B5;
     border-radius: 14px;
 
-    text-color: #E8A6C8;
+    text-color: #EFB9C7;
 }
 
 element selected.urgent {
-    background-color: #302532;
+    background-color: #352B35;
 
     border: 1px;
-    border-color: #E8A6C8;
+    border-color: #E4A5B5;
     border-radius: 14px;
 
-    text-color: #E8A6C8;
+    text-color: #EFB9C7;
 }
 
 
@@ -223,7 +223,7 @@ element selected.urgent {
 element-text {
     background-color: transparent;
 
-    text-color: #FFF3E8;
+    text-color: #FFF5EF;
 }
 
 element normal.normal element-text,
@@ -234,7 +234,7 @@ element normal.urgent element-text,
 element alternate.urgent element-text {
     background-color: transparent;
 
-    text-color: #FFF3E8;
+    text-color: #FFF5EF;
 }
 
 element selected.normal element-text,
@@ -242,7 +242,7 @@ element selected.active element-text,
 element selected.urgent element-text {
     background-color: transparent;
 
-    text-color: #E8A6C8;
+    text-color: #EFB9C7;
 }
 
 
@@ -262,13 +262,13 @@ element-icon {
 ========================================================= */
 
 scrollbar {
-    background-color: #241D27;
+    background-color: #2A2128;
 
     width: 4px;
 }
 
 scrollbar handle {
-    background-color: #E8A6C8;
+    background-color: #E4A5B5;
 
     border-radius: 4px;
 }
@@ -279,7 +279,7 @@ scrollbar handle {
 ========================================================= */
 
 message {
-    background-color: #241D27;
+    background-color: #2A2128;
 
     padding: 0px;
 }
@@ -287,7 +287,7 @@ message {
 textbox {
     background-color: transparent;
 
-    text-color: #D4C2CE;
+    text-color: #DCC9D0;
 }
 
 
@@ -296,13 +296,13 @@ textbox {
 ========================================================= */
 
 error-message {
-    background-color: #302532;
+    background-color: #352B35;
 
     border: 1px;
-    border-color: #E8A6C8;
+    border-color: #E4A5B5;
     border-radius: 14px;
 
     padding: 12px;
 
-    text-color: #FFF3E8;
+    text-color: #FFF5EF;
 }

@@ -1,24 +1,25 @@
 /* =========================================================
-   SOFT MIDNIGHT ♡ — WAYBAR
-   Source palette. Same values as rofi / kitty / swaync / hyprlock.
+   BLUSH — WAYBAR
+   Dusty rose, warm cream, whisper lavender.
+   Same palette as rofi / kitty / swaync / hyprlock.
 ========================================================= */
 
-@define-color background #241D27;
-@define-color background-alt #302532;
+@define-color background #2A2128;
+@define-color background-alt #352B35;
 
-@define-color foreground #FFF3E8;
-@define-color foreground-dim #D4C2CE;
+@define-color foreground #FFF5EF;
+@define-color foreground-dim #DCC9D0;
 
-@define-color primary #E8A6C8;
-@define-color secondary #CDB4E9;
-@define-color accent #E88FAE;
+@define-color primary #E4A5B5;
+@define-color secondary #C9B7DB;
+@define-color accent #EFB9C7;
 
-@define-color pink #E8A6C8;
-@define-color green #B8DDBF;
-@define-color yellow #F3DFA5;
+@define-color rose #E4A5B5;
+@define-color mint #B8DDBF;
+@define-color yellow #F0DFC0;
 
-@define-color border #604D61;
+@define-color border #6D5666;
 
-@define-color active #E8A6C8;
-@define-color inactive #D4C2CE;
-@define-color urgent #F1B89D;
+@define-color active #E4A5B5;
+@define-color inactive #DCC9D0;
+@define-color urgent #EFC4B5;

@@ -1,18 +1,18 @@
 hl.config({
 	general = {
 		gaps_in = 25,
-		gaps_out = 30,
+		gaps_out = 34,
 
 		border_size = 2,
 col = {
         active_border = {
                 colors = {
-                        "#E8A6C8",
-                        "#CDB4E9",
+                        "#E4A5B5",
+                        "#C9B7DB",
                 },
                 angle = 45
         },
-        inactive_border = "rgba(D4C2CEaa)",
+        inactive_border = "rgba(DCC9D066)",
 },
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -24,7 +24,7 @@ col = {
 	},
 
 	decoration = {
-		rounding = 10,
+		rounding = 16,
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
@@ -33,20 +33,20 @@ col = {
 
 		shadow = {
 			enabled = true,
-			range = 4,
+			range = 6,
 			render_power = 3,
-			color = 0xee1a1a1a,
+			color = 0xee241820,
 		},
 		blur = {
 			enabled = true,
-			-- variant = "frost", TODO after feature comes to lts 
+			-- variant = "frost", TODO after feature comes to lts
 			-- if lucky drops :D
-			size = 3,
-			passes = 1,
-			noise = 0.1,
-			contrast = 0.8916,
-			brightness = 0.8,
-			vibrancy = 0.2696,
+			size = 5,
+			passes = 2,
+			noise = 0.06,
+			contrast = 0.9,
+			brightness = 0.85,
+			vibrancy = 0.3,
 			new_optimizations = true,
 		},
 	},

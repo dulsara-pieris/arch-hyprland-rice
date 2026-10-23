@@ -3,11 +3,13 @@
 	"spacing": 28,
 	"position": "top",
 	"margin-top": 20,
+	"reload_style_on_change": true,
 	"output": [
 		"DP-1"
 	],
 	"modules-center": [
 		"clock",
+		"custom/image",
 		"hyprland/workspaces",
 		"pulseaudio",
 		"memory",
@@ -55,13 +57,19 @@
 		"tooltip-format": "Open calendar",
 		"on-click": "waycal"
 	},
+	"custom/image": {
+		"exec": "$HOME/.config/waybar/kurukuru-animate.sh",
+		"return-type": "json",
+		"format": "{}",
+		"tooltip": false
+	},
 	"pulseaudio": {
 		"format": "♫ {volume}%",
-		"format-bluetooth": "{volume}% {icon}"
-		},
+		"format-bluetooth": "{volume}% {icon}",
 		"scroll-step": 1,
 		"on-click": "pavucontrol",
 		"ignored-sinks": [
 			"Easy Effects Sink"
 		]
 	}
+}
