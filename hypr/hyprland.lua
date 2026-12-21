@@ -77,6 +77,11 @@ hl.gesture({
 })
 
 hl.device({
-	name = "epic-mouse-v1",
+	name = "lenovo-essential-wireless-keyboard-and-mouse-combo-1",
+	sensitivity = -0.5,
+})
+
+hl.device({
+	name = "lenovo-essential-wireless-keyboard-and-mouse-combo-3",
 	sensitivity = -0.5,
 })

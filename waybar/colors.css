@@ -4,13 +4,13 @@
    Same palette as rofi / kitty / swaync / hyprlock.
 ========================================================= */
 
-@define-color background #2A2128;
-@define-color background-alt #352B35;
+@define-color background #1E1E2E;
+@define-color background-alt #1E1E2E;
 
 @define-color foreground #FFF5EF;
 @define-color foreground-dim #DCC9D0;
 
-@define-color primary #E4A5B5;
+@define-color primary #1E1E2E;
 @define-color secondary #C9B7DB;
 @define-color accent #EFB9C7;
 

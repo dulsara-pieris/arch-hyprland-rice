@@ -1,5 +1,5 @@
-# Theme: tokyo-night
-# By: Pascal Jaeger
+# Theme: blush
+# A soft pink/rose theme
 
 # Main bg
 theme[main_bg]="#2A2128"
@@ -8,37 +8,37 @@ theme[main_bg]="#2A2128"
 theme[main_fg]="#FFF5EF"
 
 # Title color for boxes
-theme[title]="#FFF5EF"
+theme[title]="#EFB9C7"
 
 # Highlight color for keyboard shortcuts
 theme[hi_fg]="#EFB9C7"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#352B35"
+theme[selected_bg]="#4A3A45"
 
 # Foreground color of selected item in processes box
 theme[selected_fg]="#FFF5EF"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#6D5666"
+theme[inactive_fg]="#8A7485"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
 theme[proc_misc]="#EFB9C7"
 
 # Cpu box outline color
-theme[cpu_box]="#6D5666"
+theme[cpu_box]="#E4A5B5"
 
 # Memory/disks box outline color
-theme[mem_box]="#6D5666"
+theme[mem_box]="#C9B7DB"
 
 # Net up/down box outline color
-theme[net_box]="#6D5666"
+theme[net_box]="#F6D6CC"
 
 # Processes box outline color
-theme[proc_box]="#6D5666"
+theme[proc_box]="#EFB9C7"
 
 # Box divider line and small boxes line color
-theme[div_line]="#6D5666"
+theme[div_line]="#8A7485"
 
 # Temperature graph colors
 theme[temp_start]="#B8D8C0"

@@ -2,9 +2,10 @@
 
 STATE_FILE="$HOME/.config/awww/current-wallpaper"
 
-awww-daemon &
-
-sleep 1
+if ! pgrep -x awww-daemon >/dev/null; then
+        awww-daemon &
+        sleep 1
+fi
 
 if [[ -f "$STATE_FILE" ]] && [[ -f "$(cat "$STATE_FILE")" ]]; then
         awww img "$(cat "$STATE_FILE")"

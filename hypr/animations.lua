@@ -50,7 +50,7 @@ hl.curve("softSpring", {
     type = "spring",
     mass = 1,
     stiffness = 210,
-    dampening = 28
+    damping = 28
 })
 
 -- =========================================================

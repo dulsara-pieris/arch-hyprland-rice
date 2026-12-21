@@ -39,8 +39,6 @@ col = {
 		},
 		blur = {
 			enabled = true,
-			-- variant = "frost", TODO after feature comes to lts
-			-- if lucky drops :D
 			size = 5,
 			passes = 2,
 			noise = 0.06,

@@ -8,7 +8,7 @@ if hyprctl clients -j | jq -e \
         ".[] | select(.class == \"$CLASS\")" >/dev/null; then
 
         # Already exists → show/hide scratchpad
-        hyprctl dispatch togglespecialworkspace music
+        hyprctl dispatch 'hl.dsp.workspace.toggle_special("music")'
         exit 0
 fi
 
@@ -26,7 +26,7 @@ while ! hyprctl clients -j | jq -e \
 done
 
 # Move it to the special workspace
-hyprctl dispatch movetoworkspacesilent "$WORKSPACE"
+hyprctl dispatch "hl.dsp.window.move({ workspace = \"$WORKSPACE\", silent = true })"
 
 # Show the scratchpad
-hyprctl dispatch togglespecialworkspace music
+hyprctl dispatch 'hl.dsp.workspace.toggle_special("music")'

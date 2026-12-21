@@ -16,11 +16,11 @@
 		"custom/calendar"
 	],
 	"memory": {
-		"format": "RAM {used}G"
+		"format": "  {used}G"
 	},
 	"clock": {
 		"interval": 60,
-		"format": "{:%I:%M}"
+		"format": "  {:%I:%M}"
 	},
 	"hyprland/workspaces": {
 		"all-outputs": true,
@@ -64,8 +64,8 @@
 		"tooltip": false
 	},
 	"pulseaudio": {
-		"format": "♫ {volume}%",
-		"format-bluetooth": "{volume}% {icon}",
+		"format": "󰎈  {volume}%",
+		"format-bluetooth": "󰎈  {volume}% {icon}",
 		"scroll-step": 1,
 		"on-click": "pavucontrol",
 		"ignored-sinks": [
