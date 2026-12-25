@@ -16,9 +16,6 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -----------------------
 ---- LOOK AND FEEL ----
 -----------------------
-
--- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
-
 hl.config({
 	dwindle = {
 		preserve_split = true,
