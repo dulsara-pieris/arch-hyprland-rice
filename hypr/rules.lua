@@ -45,37 +45,3 @@ hl.window_rule({
     float = true,
     size = { 800, 600 },
 })
-
-hl.on("window.open", function(win)
-    if win.workspace.name ~= "special:music" then
-        return
-    end
-
-    if win.class == "io.bassi.Amberol" then
-        return
-    end
-
-    -- Move other windows to workspace 1
-    hl.dispatch(hl.dsp.window.move({
-        window = win,
-        workspace = "1",
-        follow = false,
-    }))
-end)
-
-hl.on("window.move_to_workspace", function(win, ws)
-    if win.class ~= "io.bassi.Amberol" then
-        return
-    end
-
-    if ws.name == "special:music" then
-        return
-    end
-
-    -- Keep Amberol in the music workspace
-    hl.dispatch(hl.dsp.window.move({
-        window = win,
-        workspace = "special:music",
-        follow = false,
-    }))
-end)
